@@ -69,12 +69,6 @@
   .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
   .nav-links a:hover { color: var(--text); }
   .hero { min-height: 100vh; display: flex; align-items: center; padding: 7rem 3rem 4rem; position: relative; overflow: hidden; }
-  .hero-blobs { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
-  .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.25; }
-  .blob-1 { width: 500px; height: 500px; background: var(--pink); top: -100px; right: -100px; animation: float 8s ease-in-out infinite; }
-  .blob-2 { width: 400px; height: 400px; background: var(--teal); bottom: -50px; left: -80px; animation: float 10s ease-in-out infinite reverse; }
-  .blob-3 { width: 300px; height: 300px; background: var(--amber); top: 40%; left: 40%; animation: float 7s ease-in-out infinite 2s; }
-  @keyframes float { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-30px) scale(1.05); } }
   .hero-content { position: relative; z-index: 1; max-width: 700px; }
   .hero-tag { display: inline-block; background: var(--purple-light); color: var(--purple); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.4rem 1rem; border-radius: 999px; margin-bottom: 1.5rem; animation: fadeUp 0.6s ease both; }
   .hero h1 { font-family: 'Fraunces', serif; font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 900; line-height: 1.05; margin-bottom: 1.5rem; animation: fadeUp 0.6s ease 0.1s both; }
@@ -235,20 +229,14 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-blobs">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-  </div>
   <div class="hero-content">
-    <div class="hero-tag">✦ Sprayberry STEM · Class of '26</div>
+    <div class="hero-tag">KSU Computer Engineering · Sprayberry STEM '26</div>
     <h1>
-      Techy.<br>
-      <span class="highlight">Creative.</span><br>
-      <span class="highlight-2">Curious.</span>
+      Maddox<br>
+      <span class="highlight">Winchester</span>
     </h1>
     <p class="hero-sub">
-      My name is Robert Winchester, but I go by Maddox. I've been passionate about computer science and technology for most of my life, and I'm proud to be part of the Sprayberry STEM program, heading to KSU for Computer Engineering.
+      Computer Engineering student at Kennesaw State. I've been into computers for as long as I can remember. I mod keyboards and game consoles, and I design signs and car wraps at The Inhouse.
     </p>
     <div class="hero-btns">
       <a href="#achievements" class="btn-primary">See My Work</a>
@@ -270,7 +258,7 @@
   </div>
   <div class="stat">
     <div class="stat-num" style="color: #EF9F27;">KSU</div>
-    <div class="stat-label">College Bound</div>
+    <div class="stat-label">Current School</div>
   </div>
   <div class="stat">
     <div class="stat-num" style="color: #AFA9EC; font-size: 1.4rem; line-height: 1.1;">Computer<br>Engineering</div>
@@ -283,27 +271,23 @@
   <div class="about-grid">
     <div class="about-visual">
       <div class="about-card about-card-main">
-        <div class="card-icon">💻</div>
         <h3>Computer Engineering</h3>
-        <p>Passionate about tech and CS, heading to KSU to turn that passion into a career.</p>
+        <p>Now at KSU, turning my interest in tech into a career.</p>
       </div>
       <div class="about-card about-card-2">
-        <div class="card-icon">🔧</div>
         <h3>Hands-on Builder</h3>
         <p>From design competitions to car wraps, I love making things.</p>
       </div>
       <div class="about-card about-card-3">
-        <div class="card-icon">🚀</div>
         <h3>STEM and TSA</h3>
         <p>Sprayberry STEM, TSA officer.</p>
       </div>
     </div>
     <div class="about-text">
       <div class="section-tag" style="background: var(--pink-light); color: #D4537E;">About Me</div>
-      <h2 class="section-title">Hi, I'm <em style="color: var(--pink); font-style: italic;">Maddox</em> 👋</h2>
-      <!-- ✏️ Edit these paragraphs anytime -->
+      <h2 class="section-title">Hi, I'm <em style="color: var(--pink); font-style: italic;">Maddox</em></h2>
       <p>My name is Robert Winchester, but I go by Maddox. I've been drawn to computers and technology for as long as I can remember, and that curiosity led me to Sprayberry's STEM program, where I've been able to explore engineering, design, and computer science in a hands-on environment.</p>
-      <p>Outside the classroom, I've toured tech companies with my cousin Allison, who has worked at places like Microsoft, getting a real look at what careers in technology look like from the inside. I've also worked as a graphic designer at <a href="https://www.theinhouse.com/" target="_blank" rel="noopener">The Inhouse</a>, a metro Atlanta design, print, and install shop, creating logos, signage, and car wraps for clients. I'm a member of TSA, the National Honor Society, and HOPE Club, and I'm headed to Kennesaw State University to study Computer Engineering.</p>
+      <p>Outside the classroom, I've toured tech companies with my cousin Allison, who has worked at places like Microsoft, getting a real look at what careers in technology look like from the inside. I've also worked as a graphic designer at <a href="https://www.theinhouse.com/" target="_blank" rel="noopener">The Inhouse</a>, a metro Atlanta design, print, and install shop, creating logos, signage, and car wraps for clients. I'm a member of TSA, the National Honor Society, and HOPE Club, and I'm now studying Computer Engineering at Kennesaw State University.</p>
       <div class="skills-list">
         <span class="skill-chip" style="background: var(--purple-light); color: #534AB7;">Computer Engineering</span>
         <span class="skill-chip" style="background: var(--teal-light); color: var(--teal);">Technology</span>
@@ -324,54 +308,42 @@
     <h2 class="section-title">Achievements and<br><em style="color: var(--amber);">Accomplishments</em></h2>
     <div class="achieve-grid">
 
-      <!-- ✏️ ACHIEVEMENT 1 -->
       <div class="achieve-card" style="background: var(--purple-light); color: var(--purple);">
-        <div class="achieve-icon">🏆</div>
         <div class="achieve-label">Academic Honor</div>
         <div class="achieve-title">AP Scholar</div>
         <div class="achieve-desc">Earned the AP Scholar distinction by passing multiple AP exams, recognizing outstanding academic achievement across subjects.</div>
         <div class="achieve-year">2025</div>
       </div>
 
-      <!-- ✏️ ACHIEVEMENT 2 -->
       <div class="achieve-card" style="background: var(--teal-light); color: var(--teal);">
-        <div class="achieve-icon">📚</div>
         <div class="achieve-label">Academic</div>
         <div class="achieve-title">National Honor Society</div>
         <div class="achieve-desc">Invited into NHS for academic excellence, leadership, service, and strong character throughout high school.</div>
         <div class="achieve-year">2025–26</div>
       </div>
 
-      <!-- ✏️ ACHIEVEMENT 3 -->
       <div class="achieve-card" style="background: var(--pink-light); color: var(--pink);">
-        <div class="achieve-icon">🌱</div>
         <div class="achieve-label">Extracurricular</div>
         <div class="achieve-title">HOPE Club</div>
         <div class="achieve-desc">Active member of HOPE Club, contributing to community-focused initiatives and building connections within the school.</div>
         <div class="achieve-year">2024–26</div>
       </div>
 
-      <!-- ✏️ ACHIEVEMENT 4 -->
       <div class="achieve-card" style="background: var(--amber-light); color: var(--coral);">
-        <div class="achieve-icon">🥄</div>
         <div class="achieve-label">STEM Competition</div>
         <div class="achieve-title">4th Place, State, Garage Build</div>
         <div class="achieve-desc">Competed in a challenge to design and build a garage for an unknown vehicle with limited time and resources, placing 4th in the state.</div>
         <div class="achieve-year">2023–24</div>
       </div>
 
-      <!-- ✏️ ACHIEVEMENT 5 -->
       <div class="achieve-card" style="background: var(--blue-light); color: var(--blue);">
-        <div class="achieve-icon">🌪️</div>
         <div class="achieve-label">STEM Competition</div>
         <div class="achieve-title">Storm Structure Build</div>
         <div class="achieve-desc">Designed and built a structure engineered to survive a simulated storm and tornado, testing real-world structural engineering principles.</div>
         <div class="achieve-year">2024–25</div>
       </div>
 
-      <!-- ✏️ ACHIEVEMENT 6 -->
       <div class="achieve-card" style="background: var(--green-light); color: var(--green);">
-        <div class="achieve-icon">🎃</div>
         <div class="achieve-label">Community</div>
         <div class="achieve-title">Trunk or Treat</div>
         <div class="achieve-desc">Participated in Trunk or Treat events junior and senior year, giving back to the school community and connecting with younger students.</div>
@@ -512,7 +484,6 @@
     <div class="club-grid">
 
       <div class="club-card" style="border-top: 4px solid var(--teal);">
-        <div class="club-icon">🔬</div>
         <div class="club-name">STEM Club</div>
         <div class="club-years">Freshman – Senior · 2022–26</div>
         <div class="club-desc">Active member all four years of high school. Participated in hands-on science and engineering activities, worked on collaborative projects, and competed in STEM challenges as part of Sprayberry's STEM program.</div>
@@ -520,7 +491,6 @@
       </div>
 
       <div class="club-card" style="border-top: 4px solid var(--blue);">
-        <div class="club-icon">⚙️</div>
         <div class="club-name">TSA</div>
         <div class="club-years">Sophomore &amp; Junior · 2023–25</div>
         <div class="club-desc">Technology Student Association member and club officer for two years. Competed in state-level engineering challenges including the Garage Build (4th place, state) and the Storm Structure Build. Also participated in Trunk or Treat 2024 as part of TSA, volunteering at the school event. TSA sharpened my skills in design, problem-solving, and working under pressure.</div>
@@ -528,14 +498,12 @@
       </div>
 
       <div class="club-card" style="border-top: 4px solid var(--amber);">
-        <div class="club-icon">🎲</div>
         <div class="club-name">Table Toppers</div>
         <div class="club-years">Freshman · 2022–23</div>
         <div class="club-desc">Board games club during freshman year. A great way to build teamwork and connect with people outside of my usual circle. I had a lot of fun in this club and learned how to play a couple of new games.</div>
       </div>
 
       <div class="club-card" style="border-top: 4px solid var(--pink);">
-        <div class="club-icon">🌱</div>
         <div class="club-name">HOPE Club</div>
         <div class="club-years">Senior · 2025–26</div>
         <div class="club-desc">A Spanish heritage organization I joined senior year. I came to meetings and learned about different ways to participate, connect with the community, and get involved in service.</div>
@@ -633,7 +601,7 @@
           <span class="stem-entry-tag" style="background: var(--purple-light); color: #534AB7;">Tech Industry</span>
           <div class="stem-entry-title">Allison · Cousin in Tech</div>
           <div class="stem-entry-meta">Visited in NY · Summer 2024</div>
-          <p class="stem-entry-reflection">My cousin Allison has worked at companies like Microsoft and most recently at a 3D printing company in New York. I got to spend time with her on a trip to NY where she shared what tech careers really look like, her day to day, the kinds of problems she works on, and how different roles fit together at a company that size. The biggest connection I made was seeing how Computer Engineering doesn't just mean writing code in a cubicle. It can mean working on physical hardware, manufacturing, and design, which is exactly the kind of mix I'm interested in for college and beyond.</p>
+          <p class="stem-entry-reflection">My cousin Allison has worked at Microsoft and now works at a 3D printing company in New York. When I visited her in NY she told me what her days are actually like, what problems she works on, and how all the different teams fit together. I always kind of pictured tech as just coding at a desk, but she showed me it can also be hardware, manufacturing, and design, which is pretty much the mix I want to do.</p>
         </div>
       </div>
 
@@ -644,7 +612,7 @@
           <span class="stem-entry-tag" style="background: var(--blue-light); color: #185FA5;">STEMinar Speaker</span>
           <div class="stem-entry-title">Mona Wade · Software Engineer at Microsoft</div>
           <div class="stem-entry-meta">Sprayberry STEM Speaker Series</div>
-          <p class="stem-entry-reflection">Mona Wade came to one of our STEMinars to talk about her work as a software engineer at Microsoft. She walked us through what her day to day actually looks like, collaborating across teams, working on real products at scale, and the path she took to get there. The biggest takeaway for me was how much software engineering is about communication and problem-solving, not just code. As someone going into Computer Engineering, hearing from someone in the field at a top company made the path feel a lot more real and reachable.</p>
+          <p class="stem-entry-reflection">Mona Wade, a software engineer at Microsoft, came to talk at one of our STEMinars. She went over what a normal day looks like for her, working with other teams on products a ton of people use, and how she ended up there. I was surprised how much of her job is talking to people and figuring out problems, not just writing code. Hearing it from someone actually doing it made the whole path feel a lot more doable.</p>
         </div>
       </div>
 
@@ -655,7 +623,7 @@
           <span class="stem-entry-tag" style="background: var(--coral-light); color: #993C1D;">Real Estate &amp; Data</span>
           <div class="stem-entry-title">Appraisal · Working in Real Estate</div>
           <div class="stem-entry-meta">Summer 2025 · On-the-job experience with my grandma</div>
-          <p class="stem-entry-reflection">I spent the most recent summer working with my grandma, who's a house appraiser. I got to do a little of everything, from measuring properties, looking up comparable sales, and driving her around. I even went to a networking event called Brews and Views where appraisers, agents, and homeowners connect and pitch houses. I even got to see the plan for the city before it was really advertised to the public, cool right? The STEM connection was bigger than I expected. Appraisal is built on data, collecting accurate measurements, analyzing market comps, and making valuations based on patterns. It showed me that careful data work and clear analysis aren't just an engineering thing. They're the foundation of a lot of professions.</p>
+          <p class="stem-entry-reflection">I spent the most recent summer working with my grandma, who's a house appraiser. I got to do a little of everything, from measuring properties, looking up comparable sales, and driving her around. I even went to a networking event called Brews and Views where appraisers, agents, and homeowners connect and pitch houses. I even got to see the plan for the city before it was really advertised to the public, cool right? Turns out appraising is a lot of data: getting exact measurements, comparing sales, and spotting patterns to land on a price. It's the same kind of careful work engineering needs.</p>
         </div>
       </div>
 
@@ -666,7 +634,7 @@
           <span class="stem-entry-tag" style="background: var(--teal-light); color: var(--teal);">STEM Field Trip</span>
           <div class="stem-entry-title">Cobb Galleria · Autonomous Shuttle Demo</div>
           <div class="stem-entry-meta">April 23, 2024 · Sprayberry STEM Field Trip</div>
-          <p class="stem-entry-reflection">Took a STEM field trip to Cobb Galleria Centre to learn about the Cumberland Sweep program and ride the Hopper, an autonomous shuttle running through the Cumberland district. Seeing self-driving tech in person was wild. The shuttle uses sensors, mapping, and real-time decision making to navigate without a driver. It made the connection clear between what I'm studying and where the industry is actually heading. Self-driving vehicles are basically a giant computer engineering problem on wheels, software, hardware, sensors, and safety systems all working together. Definitely one of those days that made me interested in Computer Engineering.</p>
+          <p class="stem-entry-reflection">We took a STEM field trip to the Cobb Galleria Centre to learn about the Cumberland Sweep program and ride the Hopper, a self-driving shuttle that runs around the Cumberland area. Riding in it was wild. It uses sensors and maps to figure out where to go with nobody driving. A self-driving car is basically one big computer engineering project, with software, hardware, and sensors all working together, and that trip was one of the days that got me into Computer Engineering.</p>
         </div>
       </div>
 
@@ -718,7 +686,7 @@
 <footer>
   <div class="footer-name">Maddox Winchester</div>
   <p>Sprayberry STEM · Computer Engineering · Class of '26</p>
-  <div class="footer-tag">✦ Robert "Maddox" Winchester</div>
+  <div class="footer-tag">Robert "Maddox" Winchester</div>
 </footer>
 
 <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
